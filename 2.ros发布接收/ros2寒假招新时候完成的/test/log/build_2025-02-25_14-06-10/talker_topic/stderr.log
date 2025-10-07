@@ -1,0 +1,5 @@
+  File "/home/guihuayu/test/install/talker_topic/lib/python3.8/site-packages/talker_topic/talker_pub_node.py", line 1
+    mport rclpy
+          ^
+SyntaxError: invalid syntax
+

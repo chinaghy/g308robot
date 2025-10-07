@@ -1,0 +1,4 @@
+[console_scripts]
+listener_node = talker_topic.talker_sub_node:main
+talker_node = talker_topic.talker_pub_node:main
+
